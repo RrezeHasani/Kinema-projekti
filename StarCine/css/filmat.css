@@ -1,0 +1,12 @@
+.movies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.movie {
+  width: 190px;
+  background-color: #1c1c1c;
+  border-radius: 8px;
+  overflow: hidden;
+}
