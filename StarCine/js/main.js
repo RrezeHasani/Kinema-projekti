@@ -8,3 +8,6 @@ function zgjidh(butonat) {
     });
   }
 }
+
+zgjidh(document.querySelectorAll(".date"));
+zgjidh(document.querySelectorAll(".time"));
