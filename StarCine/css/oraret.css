@@ -22,3 +22,19 @@
     background-color: #d90b0b;
     border-color: #d90b0b;
 }
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th{
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #444;
+}
+
+td{
+    padding: 10px;
+    border-bottom: 1px solid #333;
+}
