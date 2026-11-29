@@ -112,3 +112,21 @@
 #total {
   margin: 12px 0;
 }
+@media (max-width: 768px) {
+  .booking {
+    flex-direction: column;
+  }
+
+  .movie-box {
+    width: 100%;
+  }
+
+  .seat {
+    width: 24px;
+    height: 20px;
+  }
+
+  .seat-row {
+    gap: 4px;
+  }
+}
