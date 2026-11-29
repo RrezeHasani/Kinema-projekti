@@ -77,3 +77,32 @@ fieldset label{
     display: inline-block;
     margin-right: 10px;
 }
+
+.check{
+    margin-bottom: 15px;
+}
+
+.note{
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.note a{
+    color: #d90b0b;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px){
+    .auth{
+        padding: 20px 15px;
+    }
+
+.auth-left{
+    display: none;
+}
+
+.auth-box{
+    width: 100%;
+}
+}
