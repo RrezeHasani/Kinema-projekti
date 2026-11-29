@@ -39,6 +39,29 @@
         <form action="#" method="post" id="registerForm">
           <label for="name">Emri i plote</label>
           <input type="text" id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="password">Fjalekalimi</label>
+          <div class="password-box">
+            <input type="password" id="password" name="password" minlength="6" required>
+            <button type="button" class="show-btn">Shfaq</button>
+          </div>
+
+          <label for="confirm">Konfirmo Fjalekalimin</label>
+          <div class="password-box">
+            <input type="password" id="confirm" name="confirm" required>
+            <button type="button" class="show-btn">Shfaq</button>
+          </div>
+
+          <label for="city">Qyteti</label>
+          <select id="city" name="city">
+            <option value="prishtine">Prishtine</option>
+            <option value="prizeren">Prizeren</option>
+            <option value="peje">Peje</option>
+            <option value="tjeter">Tjeter</option>
+          </select>
         </form>
       </section>
     </main>
