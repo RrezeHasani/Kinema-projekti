@@ -37,3 +37,78 @@
   margin-top: 1rem;
   font-size: 0.9rem;
 }
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.dot {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 0.2rem;
+}
+
+.dot.taken {
+  background-color: #d32f2f;
+}
+
+.dot.free {
+  background-color: #2e9e3e;
+}
+
+.cinema-hall {
+  background-color: var(--dark-2);
+  border: 1 px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.screen {
+  width: 80%;
+  margin: 0 auto 1.25rem;
+  padding: 0.4rem;
+  background-color: #2a2a2a;
+  border-radius: 0 0 50% 50%;
+  font-weight: 600;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  margin-bottom: 0.4rem;
+}
+
+.row-letter {
+  width: 1.2rem;
+  font-weight: 600;
+}
+
+.seat {
+  width: 34px;
+  height: 24px;
+  border: none;
+  border-radius: 4px;
+  background-color: #2e9e3e;
+  cursor: pointer;
+}
+
+.seat.taken {
+  background-color: #d32f2f;
+  cursor: not-allowed;
+}
+
+.seat.selected {
+  background-color: gold;
+}
+
+#info,
+#total {
+  margin: 12px 0;
+}
