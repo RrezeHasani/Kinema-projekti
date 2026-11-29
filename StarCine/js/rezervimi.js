@@ -36,6 +36,7 @@ if (taken.includes(id)){
 }
 
 row.appendChild(seat);
-} 
+}
+ 
 
 seats.appendChild(row);
