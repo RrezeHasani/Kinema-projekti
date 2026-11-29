@@ -17,7 +17,7 @@ for (const letter of rows){
     name.classList.add("letter");
     name.textContent = letter;
     row.appendChild(name);
-}
+
 
 for (let n = 1; n <= 9; n++){
     const id = letter + n;
@@ -40,3 +40,4 @@ row.appendChild(seat);
  
 
 seats.appendChild(row);
+}
