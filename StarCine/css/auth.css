@@ -1,0 +1,35 @@
+.auth{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 30px;
+    background: linear-gradient(rgba(0, 0, 0, 0.6) rgba(0, 0, 0, 0.6)), url() / cover no-repeat;
+}
+
+.auth-left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.auth-left img{
+    width: 20px;
+}
+
+auth-left p{
+    font-size: 30px;
+    font-style: italic;
+}
+
+auth-box {
+    width: 400px;
+    background-color: 1c1c1c;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+auth-box h1{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
