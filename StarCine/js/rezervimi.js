@@ -41,3 +41,30 @@ row.appendChild(seat);
 
 seats.appendChild(row);
 }
+
+function perditeso(){
+    const selected = document.querySelectorAll(".seat.selected");
+    const names = [];
+
+for (const seat of selected){
+    names.push(seat.title);
+}
+
+if(selected.length === 0){
+    info.textContent = "Nuk ke zgjedhur asnje vend.";
+} else {
+    info.textContent = "Vendet e zgjedhura:" + names.join(",");
+}
+
+total.textContent = "Totali: " + (selected.length * price).toFixed(2) + "€";
+}
+
+confirmBtn.addEventListener("click", function(){
+    const selected = document.querySelectorAll(".seat.selected");
+   
+  if(selected.length === 0){
+    alert("Zgjidh te pakten nje vend!");
+} else {
+    alert("Rezervimi u konfirmua!");
+}
+});
