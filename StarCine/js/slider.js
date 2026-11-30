@@ -18,3 +18,11 @@ next.addEventListener("click", function (){
     }
     shfaq();
 });
+
+prev.addEventListener("click", function(){
+    i--;
+    if(i < 0){
+        i = slides.length - 1;
+    }
+    shfaq();
+});
