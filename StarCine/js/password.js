@@ -13,3 +13,17 @@ for (const button of buttons) {
     }
   });
 }
+
+const form = document.getElementaryById("registerForm");
+
+if (form !== null) {
+  form.addEventListener("submit", function (event) {
+    const password = document.getElementaryById("password").value;
+    const confirm = document.getElementaryById("confirm").value;
+
+    if (password !== confirm) {
+      event.preventDefault();
+      alert("Fjalekalimet nuk perputhen!");
+    }
+  });
+}
