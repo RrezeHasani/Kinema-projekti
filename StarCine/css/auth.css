@@ -6,7 +6,7 @@
   padding: 40px 30px;
   background:
     linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-    url() center / cover no-repeat;
+    url("../images/backgrounds/auth-bg.jpg") center / cover no-repeat;
 }
 
 .auth-left {
